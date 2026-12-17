@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="An AI-powered student support chatbot built with Python NLP."
+    >
+
+    <title>Student Support AI | Chatbot</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+
+    <script
+        src="{{ url_for('static', filename='js/chat.js') }}"
+        defer
+    ></script>
+</head>
+
+<body>
+
+    <main class="app-container">
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">AI</div>
+
+                <div>
+                    <h1>StudentSupport</h1>
+                    <p>Intelligent Assistant</p>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <p class="section-label">WORKSPACE</p>
+
+                <div class="workspace-item active">
+                    <span class="nav-icon">◈</span>
+                    <span>AI Assistant</span>
+                </div>
+            </div>
+
+            <div class="sidebar-info">
+                <div class="info-icon">✦</div>
+                <h3>Learning made easier</h3>
+                <p>
+                    Ask questions about Python, programming,
+                    NLP, databases and software development.
+                </p>
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="status-dot"></div>
+                <span>System operational</span>
+            </div>
+
+        </aside>
+
+
+        <section class="chat-section">
+
+            <header class="topbar">
+
+                <div class="assistant-details">
+
+                    <div class="assistant-avatar">AI</div>
+
+                    <div>
+                        <h2>Student Support Assistant</h2>
+
+                        <div class="online-status">
+                            <span class="status-dot"></span>
+                            <span>Online and ready to help</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="clear-button"
+                    id="clearChatButton"
+                    title="Clear conversation history"
+                >
+                    <span>↻</span>
+                    Clear chat
+                </button>
+
+            </header>
+
+
+            <div class="chat-content" id="chatContent">
+
+                <div class="messages-container" id="messagesContainer">
+
+                    <div class="welcome-card" id="welcomeCard">
+
+                        <div class="welcome-icon">✦</div>
+
+                        <h2>Hello! How can I help you?</h2>
+
+                        <p>
+                            I'm your Student Support AI Assistant.
+                            Ask me anything about programming,
+                            Python or software development.
+                        </p>
+
+                        <div class="suggestion-heading">
+                            TRY ASKING
+                        </div>
+
+                        <div class="suggestion-list">
+
+                            <button
+                                type="button"
+                                class="suggestion-button"
+                                data-message="What is Python?"
+                            >
+                                What is Python?
+                                <span>→</span>
+                            </button>
+
+                            <button
+                                type="button"
+                                class="suggestion-button"
+                                data-message="Explain natural language processing"
+                            >
+                                What is NLP?
+                                <span>→</span>
+                            </button>
+
+                            <button
+                                type="button"
+                                class="suggestion-button"
+                                data-message="What is Flask?"
+                            >
+                                What is Flask?
+                                <span>→</span>
+                            </button>
+
+                            <button
+                                type="button"
+                                class="suggestion-button"
+                                data-message="Suggest a Python project"
+                            >
+                                Suggest a Python project
+                                <span>→</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <footer class="input-area">
+
+                <form id="chatForm" class="chat-form">
+
+                    <div class="input-wrapper">
+
+                        <textarea
+                            id="messageInput"
+                            name="message"
+                            placeholder="Ask your question here..."
+                            rows="1"
+                            maxlength="1000"
+                            required
+                        ></textarea>
+
+                        <button
+                            type="submit"
+                            id="sendButton"
+                            class="send-button"
+                            aria-label="Send message"
+                        >
+                            ↑
+                        </button>
+
+                    </div>
+
+                    <div class="input-footer">
+
+                        <span>
+                            Press Enter to send · Shift + Enter for a new line
+                        </span>
+
+                        <span id="characterCount">0 / 1000</span>
+
+                    </div>
+
+                </form>
+
+                <p class="disclaimer">
+                    AI responses may not always be accurate.
+                    Verify important information.
+                </p>
+
+            </footer>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

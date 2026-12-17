@@ -1,0 +1,169 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening",
+        "how are you"
+      ],
+      "responses": [
+        "Hello! Welcome to Student Support. How can I help you?",
+        "Hi there! What would you like to know?",
+        "Hello! I'm ready to help with your questions."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you later",
+        "talk to you later"
+      ],
+      "responses": [
+        "Goodbye! Have a great day.",
+        "See you again. Keep learning!",
+        "Take care!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thank you",
+        "thanks",
+        "thank you so much",
+        "that helped"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!",
+        "Glad I could help."
+      ]
+    },
+    {
+      "tag": "identity",
+      "patterns": [
+        "who are you",
+        "what are you",
+        "what is your name"
+      ],
+      "responses": [
+        "I'm a Student Support Chatbot powered by Natural Language Processing."
+      ]
+    },
+    {
+      "tag": "capabilities",
+      "patterns": [
+        "what can you do",
+        "how can you help me",
+        "what are your features"
+      ],
+      "responses": [
+        "I can answer questions about Python, programming, NLP, Flask, databases and software projects."
+      ]
+    },
+    {
+      "tag": "python",
+      "patterns": [
+        "what is python",
+        "explain python",
+        "why use python",
+        "python programming language",
+        "tell me about python",
+        "define python language"
+      ],
+      "responses": [
+        "Python is a high-level, interpreted programming language known for its readable syntax and extensive libraries."
+      ]
+    },
+    {
+      "tag": "nlp",
+      "patterns": [
+        "what is NLP",
+        "explain natural language processing",
+        "how does NLP work",
+        "what is natural language processing",
+        "how computers understand human language"
+      ],
+      "responses": [
+        "Natural Language Processing (NLP) is a branch of AI that helps computers understand and process human language."
+      ]
+    },
+    {
+      "tag": "flask",
+      "patterns": [
+        "what is flask",
+        "explain flask",
+        "why use flask in python",
+        "what can we build with flask"
+      ],
+      "responses": [
+        "Flask is a lightweight Python web framework used to build web applications and APIs."
+      ]
+    },
+    {
+      "tag": "database",
+      "patterns": [
+        "what is sqlite",
+        "explain database",
+        "why use sqlite",
+        "what is a relational database"
+      ],
+      "responses": [
+        "SQLite is a lightweight relational database that stores information in a local database file."
+      ]
+    },
+    {
+      "tag": "projects",
+      "patterns": [
+        "suggest a python project",
+        "how to build a project",
+        "give me project ideas",
+        "what are the basic python projects",
+        "what are basic python projects",
+        "what are beginner python projects",
+        "suggest some beginner projects",
+        "give me beginner python project ideas",
+        "list python projects for beginners",
+        "what projects can I make using python",
+        "tell me some python project ideas",
+        "what are some simple python projects",
+        "recommend a python project",
+        "basic python project ideas"
+      ],
+      "responses": [
+        "Here are some beginner Python project ideas: Calculator, To-Do List, Password Generator, Contact Book, Weather Application and Quiz Application.",
+        "You can start with a Calculator, Number Guessing Game, Password Generator, Expense Tracker or Contact Book.",
+        "For a beginner, I recommend building a To-Do List, Quiz Application or Contact Management System."
+      ]
+    },
+    {
+      "tag": "github",
+      "patterns": [
+        "what is github",
+        "how to upload a project to github",
+        "how to publish my code",
+        "how do I create a repository"
+      ],
+      "responses": [
+        "GitHub is a platform for hosting and managing code repositories. You can publish your Python projects there."
+      ]
+    },
+    {
+      "tag": "support",
+      "patterns": [
+        "i need help",
+        "i have a problem",
+        "can you help me",
+        "technical support"
+      ],
+      "responses": [
+        "Sure! Describe your problem, and I'll try to guide you through it."
+      ]
+    }
+  ]
+}
